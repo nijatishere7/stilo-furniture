@@ -1,71 +1,59 @@
-# Stilo — Modern Furniture Landing Page
+# Stilo
 
-Stilo is a modern and responsive furniture landing page built with **React**, **Vite**, and **Tailwind CSS**.
-The project focuses on clean design, smooth animations, and a high-end user experience for showcasing furniture products.
+Responsive furniture store landing page with popular products, customer testimonials and a blog section.
 
-## Features
+## Project Overview
 
-* Fully responsive design
-* Smooth scroll and UI animations
-* Modern and minimal furniture-focused layout
-* Reusable component architecture
-* Animated mobile navigation
-* Infinite scrolling brand/banner effect
-* Testimonials and blog sections
-* Newsletter subscription UI
+**Stilo** is a front-end website for a modern furniture brand. Visitors move from a hero banner through service highlights, a product grid with favorites, a testimonial slider and recent blog posts to a newsletter sign-up.
+
+This project was designed and developed end-to-end, including the page layout, reusable React components, the content data file and the responsive styling.
 
 ## Tech Stack
 
-* **React 19**
-* **Vite**
-* **Tailwind CSS**
-* **Framer Motion**
-* **Swiper**
-* **Lucide React**
+### Frontend
+- React 19
+- Vite
+- Tailwind CSS v3
+- Swiper
+- Lucide React
 
-## Sections
+### Hosting
+- Vercel
 
-The landing page includes:
+## How It Works
 
-* Header (with animated navbar)
-* Hero section
-* Why Choose Us section
-* Popular Products section
-* Testimonials section
-* Blog section
-* Newsletter section
-* Footer
+1. All content (features, products, blog posts, footer links) lives in `src/constant/data.js` and is rendered by small components.
+2. The header switches to a solid background once the page is scrolled.
+3. Product cards keep their own favorite state, and testimonials run in a Swiper slider.
 
-## Styling
+## Platform Features
 
-The project uses **Tailwind CSS** with custom utility and component layers.
+### Store Sections
+- Hero banner
+- "Why Choose Us" highlights: fast shipping, easy shopping, 24/7 support, hassle-free returns
+- Popular products grid (sofas, tables, chairs, lamps) with a favorite toggle
+- Testimonials slider
+- Recent blog posts and newsletter form
 
-### Custom Utilities
+### Layout
+- Sticky header that changes on scroll, with a mobile menu
+- Reusable `Button`, `Link`, `ProductCard` and `BlogCard` components
+- Responsive grid from mobile to desktop
 
-* `.container`
-* `.section`
-* Typography styles (headings & paragraphs)
+## Main Pages
 
-### Custom Components
+### Home (single page)
+- Header → Hero → Why Choose Us → Popular Products → Testimonials → Blog → Newsletter → Footer
 
-* `.primary-btn`
-* `.secondary-btn`
+## Quick Start
 
-### UI Enhancements
+Requires **Node.js 20+**.
 
-* Smooth scrolling
-* Sticky animated header
-* Mobile sidebar navigation
-* Infinite scrolling animation
-
-## Future Improvements
-
-* Add dark mode
-* Add product filtering system
-* Improve accessibility (ARIA, keyboard nav)
-* Connect newsletter to backend
-* Add product detail pages
+```powershell
+npm install
+npm run dev              # http://localhost:5173
+```
 
 ## Author
 
-**Nicat Allahverdiyev**
+**Nijat Allahverdiyev** — Full Stack Developer
